@@ -1,0 +1,145 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.main{
+    min-height: 300px;  
+    width: 100%;  
+    background-image: url("5image for site.png");  
+    background-position: center;  
+    background-size: cover;  
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo{
+    color: rgb(255, 166, 0);
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    font-weight: 900;  
+    font-size: 80px;
+    text-align: center;
+    padding: 20px;
+}
+
+.main2{
+    width: 100%;
+    background-color: rgb(36, 11, 88);
+    min-height: auto;  
+    position: relative;
+    padding: 40px 20px;
+}
+
+/* Images gauche */
+.livres, .parfum, .detergent, .art {
+    width: 200px;
+    border-radius: 30px;
+    margin-top: 60px;
+    margin-left: 10%; /* au lieu de 300px */
+    transition: transform 0.3s;
+}
+
+.livres:hover, .parfum:hover, .detergent:hover, .art:hover {
+    transform: scale(1.25);
+}
+
+/* Images droite */
+.ecole, .chips, .jus {
+    width: 200px;
+    border-radius: 30px;
+    margin-left: 55%; /* au lieu de 750px */
+    margin-top: 60px;
+    transition: transform 0.3s;
+}
+
+.ecole:hover, .chips:hover, .jus:hover {
+    transform: scale(1.25);
+}
+
+/* Titres gauche */
+.titre1, .titre3, .titre5, .titre7 {
+    color: white;
+    margin-left: 12%; /* un peu plus que l'image */
+    margin-top: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: block;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.titre1:hover, .titre3:hover, .titre5:hover, .titre7:hover {
+    color: rgb(255, 183, 0);
+    transform: scale(1.1);
+}
+
+/* Titres droite */
+.titre2, .titre4, .titre6 {
+    color: white;
+    margin-left: 57%; /* un peu plus que l'image */
+    margin-top: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: block;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.titre2:hover, .titre4:hover, .titre6:hover {
+    color: rgb(255, 183, 0);
+    transform: scale(1.1);
+}
+
+.fin{
+    width: 100%;
+    min-height: 80px;
+}
+
+/* Responsive tablette */
+@media screen and (max-width: 1024px){
+    .livres, .parfum, .detergent, .art, 
+    .ecole, .chips, .jus {
+        width: 180px;
+    }
+    .titre1, .titre2, .titre3, .titre4, .titre5, .titre6, .titre7 {
+        font-size: 18px;
+    }
+    .logo {
+        font-size: 60px;
+    }
+}
+
+/* Responsive mobile */
+@media screen and (max-width: 768px){
+    .livres, .parfum, .detergent, .art, 
+    .ecole, .chips, .jus {
+        width: 140px;
+        margin-left: 20% !important; /* toutes les images centrées approximativement */
+        margin-top: 40px;
+    }
+    .titre1, .titre2, .titre3, .titre4, .titre5, .titre6, .titre7 {
+        margin-left: 20% !important;
+        font-size: 16px;
+    }
+    .logo{
+        font-size: 50px;
+    }
+}
+
+/* Petit mobile */
+@media screen and (max-width: 480px){
+    .livres, .parfum, .detergent, .art, 
+    .ecole, .chips, .jus {
+        width: 120px;
+        margin-left: 15% !important;
+    }
+    .titre1, .titre2, .titre3, .titre4, .titre5, .titre6, .titre7 {
+        margin-left: 15% !important;
+        font-size: 14px;
+    }
+    .logo{
+        font-size: 35px;
+    }
+}
+
+
+
